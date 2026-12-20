@@ -33,4 +33,4 @@ What I Learned
 Through this project, I learnt how to code in HTML and CSS to create a professional website, and how to adapt website design's to a company's brand. Also developed my teamwork and leadership skills, as this website was created with my classmates.
 
 Live Website
-https://hellohowareyou879.github.io/Amazon-s-T-Level-website/
+https://hellohowareyou879.github.io/T-Level-Information-Website/
